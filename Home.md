@@ -1,0 +1,3 @@
+# Welcome to the Project-T.A.G.S.-Repository wiki!
+
+SO JEI has this thing that lets you add tags that players can look up. Think of it like Instagram, but instead of looking for cat pictures you can look for cat armor, and cat weapons. Maybe if you want early cat weaponry you can look up what the modpack dev has tagged appropriate. This repository is where tags are stored and can be contributed to so that one day a large multinational tech corporation will be interested in our couple lines of script.
