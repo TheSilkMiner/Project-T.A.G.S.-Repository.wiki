@@ -113,7 +113,7 @@ The structure is as follows:
         "projectozone3"
       ]
     }
-  ]
+  ],
   "tag": "early_game",
   "color": "red",
   "targets": [
